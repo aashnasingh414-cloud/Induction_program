@@ -33,3 +33,27 @@ Day 2 – 01/08/2025
 
 2. **Dr. Priya Darshan**  
    - Guided us on **UHV (Universal Human Values)** opportunities.
+   -
+   -
+Day 4 - Induction Program
+
+The day began with **peer-to-peer interactive sessions**, followed by a short break.  
+After the break, we attended an engaging session by the *Caustic Club*.  
+Later, **Randhir Sir** and **Priya Darshani mam** guided us by delivering an insightful expert lecture.
+
+
+
+Day 5 - Induction Program
+
+We attended **peer-to-peer interactive sessions** once again, where seniors guided us on various topics.  
+Later, we had a **deep and insightful discussion** with our department teachers, which helped us understand more about our academic journey and future opportunities.
+
+
+ Day 6 - Induction Program
+
+We attended **introductory lectures** from our professors on subjects such as **Chemistry**, **Mathematics**, and **BEEE**.  
+These sessions gave us an overview of each subject as we visited the respective classrooms.  
+After the lectures, we were engaged in the process of **making our ID cards**.
+
+
+
